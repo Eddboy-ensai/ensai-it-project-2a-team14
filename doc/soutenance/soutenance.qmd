@@ -1,12 +1,7 @@
 ---
-title: "Projet traitement de données : soutenance"
-subtitle: "DataSport, l'application de gestion de bases de données sportives"
-author:
-  - "BONAVERO Méline]"
-  - "BOYCE Eddy"
-  - "CHATONNIER Eliot"
-  - "LEJARS Samuel"
-  - "MOINERAUD--DOUCET Alix"
+title: "Projet informatique 2A : soutenance"
+subtitle: "Veloscope, l'application de gestion de vélos en libre-service"
+author: "BONAVERO Méline, BOYCE Eddy, CHATONNIER Eliot, LEJARS Samuel, MOINERAUD--DOUCET&nbsp;Alix"
 date: "2026-12-09"
 date-format: "D MMMM YYYY"
 lang: fr
@@ -373,24 +368,22 @@ format:
 
 # Bilan {background-color="#2C4A6E"}
 
-## Perspectives et améliorations
+## Perspectives et améliorations  
 
-**Court terme**
+**Code**
 
 - Améliorer et harmoniser le code en utilisant des design patterns  
 
-- Implémenter des tests DAO  
-
-- Permettre une recherche de station par champ de recherche  
+- Implémenter des tests DAO   
 
 . . .
 
 \vspace*{1cm}
-**Moyen terme**
+**Fonctionnalités**
 
 - Gérer la localisation de l'utilisateur pour lui faire des recommandations plus personnalisées  
 
-- 
+- Permettre une recherche de station par champ de recherche 
 
 ## Conclusion
 
