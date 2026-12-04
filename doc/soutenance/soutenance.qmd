@@ -108,12 +108,12 @@ format:
 
 . . .
 
-\begin{block}{Forces internes}
+\vspace{0.45cm}
+\begin{block}{Forces environnementales}
 \begin{itemize}
-  \item une bonne organisation
-  \item de la bonne volonté
-  \item des compétences complémentaires
-  \item gestion des outils (GitHub, WhatsApp)
+  \item tuteur à l'écoute
+  \item template et solutions techniques fournis
+  \item jours d'immersion
 \end{itemize}
 \end{block}
 
@@ -131,12 +131,12 @@ format:
 
 . . .
 
-\vspace{0.45cm}
-\begin{block}{Forces environnementales}
+\begin{block}{Forces internes}
 \begin{itemize}
-  \item tuteur à l'écoute
-  \item template et solutions techniques fournis
-  \item jours d'immersion
+  \item une bonne organisation
+  \item de la bonne volonté
+  \item des compétences complémentaires
+  \item gestion des outils (GitHub, WhatsApp)
 \end{itemize}
 \end{block}
 
