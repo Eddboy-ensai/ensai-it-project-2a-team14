@@ -213,7 +213,7 @@ else:  # display the page without query
             key="container_even_4", border=True, height="stretch", vertical_alignment="center"
         )
         with right_cell:
-            stations_names = [station["name"] for station in stations]
+            stations_names = sorted([station["name"] for station in stations])
             selected_station = st.selectbox(
                 "Choisissez une station pour plus d'informations",
                 stations_names,
