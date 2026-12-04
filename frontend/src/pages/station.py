@@ -184,7 +184,7 @@ else:  # display the page without query
             key="container_even_3", border=True, height="stretch", vertical_alignment="center"
         )
         with left_cell:
-            liste_noms = ["Toutes les stations"] + df_stations["name"].tolist()
+            liste_noms = ["Toutes les stations"] + sorted(df_stations["name"].tolist())
             station_recherchee = st.selectbox("Trouver une station :", liste_noms)
 
             if station_recherchee == "Toutes les stations":
