@@ -1,10 +1,10 @@
 Rappel : garder un discours destiné à des personnes qui ne connaissent pas du tout le sujet ni l'appli
 
-Présentation groupe + intro (projet DE DEMAIN) Méline
-Cahier des charges Eddy
-Faiblesses et forces : Eliot et Samuel
-Présentation des fonctionnalités : Alix
-Schéma de l'architecture : Eddy
+Présentation groupe + intro (projet DE DEMAIN) Méline  
+Cahier des charges Eddy  
+Faiblesses et forces : Eliot et Samuel  
+Présentation des fonctionnalités : Alix  
+Schéma de l'architecture : Eddy  
 1) Station : Méline (paroles) + Eliot
 2) Favoris : Alix + Samuel
 3) Compte : Eliot + Méline
