@@ -148,7 +148,7 @@ if event.selection and event.selection["objects"].get("stations"):
                 )
                 col.append({
                     "Station": station["station"]["name"],
-                    "Score de fiabilité": station["score"],
+                    "Score de recommandation": station["score"],
                     "Vélos dispo": latest_record["data"]["nb_available_bikes"],
                     "Emplacements libres": latest_record["data"]["nb_available_spaces"],
                 })
