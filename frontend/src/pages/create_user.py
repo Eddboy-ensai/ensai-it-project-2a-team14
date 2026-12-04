@@ -25,5 +25,7 @@ if st.button("Créer"):
         st.success("Compte créé")
         time.sleep(1)
         st.switch_page("pages/home.py")
+    elif reponse["status_code"] == 400:
+        st.error("Cet identifiant est déjà utilisé, veuillez en choisir un autre")
     else:
         st.error(f"Erreur {reponse['status_code']}")
