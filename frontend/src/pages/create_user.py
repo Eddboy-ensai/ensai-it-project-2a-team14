@@ -11,6 +11,9 @@ logger = get_page_logger("create_user")
 
 st.set_page_config(page_title="Créer un compte")
 
+if st.button("Retour au menu"):
+    st.switch_page("pages/home.py")
+
 st.title("Créer un compte")
 
 username = st.text_input("Identifiant")
@@ -24,6 +27,3 @@ if st.button("Créer"):
         st.switch_page("pages/home.py")
     else:
         st.error(f"Erreur {reponse['status_code']}")
-
-if st.button("Retour au menu"):
-    st.switch_page("pages/home.py")

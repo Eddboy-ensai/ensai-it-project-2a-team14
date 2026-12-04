@@ -26,6 +26,9 @@ st.html(
     """
 )
 
+if st.button("Retour"):
+    st.switch_page("pages/station.py")
+
 col1, col2 = st.columns([6, 1])
 col1.title("Suggestion de stations")
 
@@ -153,6 +156,3 @@ if event.selection and event.selection["objects"].get("stations"):
             st.dataframe(pd.DataFrame(col), hide_index=True)
         else:
             st.error(f"Erreur {response['status_code']} : {response['data']}")
-
-if st.button("Retour"):
-    st.switch_page("pages/station.py")
