@@ -160,6 +160,10 @@ else:  # display the page without query
 
     user_id = st.session_state["user"]["id_user"]
 
+    st.subheader("Accéder à la suggestion de station :")
+    if st.button("Cliquez ici"):
+        st.switch_page("pages/suggestion.py")
+
     # dataframe for the map
     df_stations = pd.DataFrame(stations)
 
@@ -184,7 +188,7 @@ else:  # display the page without query
             key="container_even_3", border=True, height="stretch", vertical_alignment="center"
         )
         with left_cell:
-            liste_noms = ["Toutes les stations"] + df_stations["name"].tolist()
+            liste_noms = ["Toutes les stations"] + sorted(df_stations["name"].tolist())
             station_recherchee = st.selectbox("Trouver une station :", liste_noms)
 
             if station_recherchee == "Toutes les stations":
@@ -201,10 +205,6 @@ else:  # display the page without query
                 size="capacity",
                 color="marker_color",
             )
-
-    st.subheader("Accéder à la suggestion de station :")
-    if st.button("Cliquez ici"):
-        st.switch_page("pages/suggestion.py")
 
     with col_tableau:
         st.subheader("Informations sur les stations")
