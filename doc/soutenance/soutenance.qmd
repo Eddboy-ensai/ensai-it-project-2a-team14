@@ -72,11 +72,13 @@ format:
 ::: {.column width="55%"}
 **Demandes**  
 
-- Application d'information de stations de vélo
-- Obtenir des statistiques
-- Obtenir des recommandations et des prévisions
-- Adaptable aux différentes villes
-- Gestion utilisateur
+- Application d'informations sur les stations de vélo
+- F1 : gestion des utilisateurs  
+- F2 : collecte des données de l'API externe d'une ville  
+- F3 : consultation d'une station  
+- F4 : score de fiabilité des stations  
+- F5 : recommandation de station  
+- FO1 : prévision de disponibilité  
 
 :::
 
@@ -85,8 +87,9 @@ format:
 ::: {.column width="40%"}
 \begin{block}{Contraintes}
 \begin{itemize}
-  \item première expérience de développement d'API
-  \item développement en parallèle de l'apprentissage
+  \item existence de comptes "administrateurs"
+  \item adaptable aux différentes villes (format GBFS)
+  \item construire les indicateurs sur l'historique des enregistrements
 \end{itemize}
 \end{block}
 :::
@@ -101,6 +104,7 @@ format:
 
 \begin{block}{Faiblesses environnementales}
 \begin{itemize}
+  \item première expérience de développement d'API
   \item sujet ambitieux et complexe (backend + frontend)
   \item du temps libre lorsque l'on n'avait pas les compétences, plus de temps lorsqu'on les avait
 \end{itemize}
@@ -126,6 +130,7 @@ format:
 \begin{block}{Faiblesses internes}
 \begin{itemize}
   \item des points de vue différents (usage de l'IA)
+  \item développement en parallèle de l'apprentissage
 \end{itemize}
 \end{block}
 
@@ -373,7 +378,7 @@ Interface de l'application
 
 - Améliorer et harmoniser le code en utilisant des design patterns  
 
-- Implémenter des tests DAO   
+- Implémenter des tests DAO  
 
 . . .
 
