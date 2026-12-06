@@ -180,9 +180,9 @@ format:
   \node[box, text width=4.2cm] (b) at (0,2.5) {
   \textbf{Afficher des informations}
   \rule{\linewidth}{0.4pt}
-  - Disponibilités des stations \\
   - Statistiques en temps réel \\
-  - Historique des disponibilités
+  - Historique des disponibilités \\
+  - Prévision de disponibilité
   };
   \draw[-, thick] (a) -- (b);
 }
@@ -193,7 +193,7 @@ format:
   \textbf{Obtenir des recommandations}
   \rule{\linewidth}{0.4pt}
   - tenir compte de la disponibilité en temps réel \\
-  - construire un score
+  - scores de recommandation adaptés
   };
   \draw[-, thick] (a) -- (c);
 }
