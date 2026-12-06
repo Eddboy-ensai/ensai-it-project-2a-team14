@@ -311,21 +311,6 @@ format:
 - des menus déroulants long
 - la carte n'est pas interactive
 
-## Obtenir des recommandations
-
-\begin{block}{Choix d'implémentation}
-\begin{itemize}
-  \item Gérer la demande via un clic sur une carte \\
-  \item Des scores différents pour chaque logique (schéma)
-\end{itemize}
-\end{block}
-
-. . .
-
-**Contraintes et limites**  
-
-- Des scores basés sur des constantes arbitraires (peuvent dépendre des villes)  
-- De la duplication de code dans les méthodes de calcul  
 
 ## Gérer les stations favorites
 
@@ -358,6 +343,30 @@ format:
 
 - les administrateurs peuvent se supprimer  
 - le non-accès aux endpoints utilise la déconnexion automatique de streamlit  
+
+## Obtenir des recommandations
+
+::: columns
+:::: {.column width=55%}
+\begin{block}{Choix d'implémentation}
+\begin{itemize}
+  \item Gérer la demande via un clic sur une carte
+  \item Des scores différents pour chaque logique (schéma)
+\end{itemize}
+\end{block}
+::::
+:::: {.column width=45%}
+![](schema_score.png)
+::::
+:::
+
+. . .
+
+**Contraintes et limites**  
+
+- Des scores basés sur des constantes arbitraires (peuvent dépendre des villes)  
+- De la duplication de code dans les méthodes de calcul
+
 
 # Bonnes pratiques
 
