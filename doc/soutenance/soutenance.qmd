@@ -243,7 +243,8 @@ format:
 \node[box] (b) at (-6.2,0) {
 \textbf{Frontend}
 \rule{\linewidth}{0.4pt}
-Interface de l'application
+- Interface de l'application \\
+- streamlit
 };
 
 
@@ -252,8 +253,9 @@ Interface de l'application
   \node[box] (c) at (0,0) {
   \textbf{Backend}
   \rule{\linewidth}{0.4pt}
-  Séparations en couches \\
-  controller/service/DAO
+  - Séparations en couches \\
+  controller/service/DAO \\
+  - fastapi et psycopg2
   };
   \draw[<->, thick] (b) -- (c) node[midway, sloped, above]{requêtes} node[midway, sloped, below]{réponses};
 %}
@@ -280,7 +282,8 @@ Interface de l'application
   \textbf{Bases de données}
   \rule{\linewidth}{0.4pt}
   - Respect des formes normales
-  - Quatre relations (Users, Stations, StationRecords, Favorites)
+  - Quatre relations (Users, Stations, StationRecords, Favorites) \\
+  - PostgreSQL
   };
   \draw[->, thick] (c) -- (d) node[midway, above]{appelle};
 }
@@ -296,8 +299,8 @@ Interface de l'application
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
-  \item Une seule page pour l'affichage des stations
-  \item Gérer par paramètre de requête
+  \item une seule page pour l'affichage des informations (généralistes et spécifiques à une station)
+  \item accès à la page d'une station par rafraichissement de la page et paramètre de requête
 \end{itemize}
 \end{block}
 
@@ -306,14 +309,14 @@ Interface de l'application
 **Contraintes et limites**  
 
 - des menus déroulants long
-- 
+- la carte n'est pas interactive
 
 ## Obtenir des recommandations
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
   \item Gérer la demande via un clic sur une carte \\
-  \item Des scores pour différents 
+  \item Des scores différents pour chaque logique (schéma)
 \end{itemize}
 \end{block}
 
@@ -329,7 +332,7 @@ Interface de l'application
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
   \item une table de liaison dans la base de données  
-  \item 
+  \item un tableau pour repertorié tous ses favoris  
 \end{itemize}
 \end{block}
 
@@ -337,8 +340,8 @@ Interface de l'application
 
 **Contraintes et limites**
 
-- une solution technique pouvant être améliorée
-- 
+- l'affichage des favoris n'est actuellement disponible que dans "Mes informations"   
+- il n'ets pas possible d'accéder rapidement à la page de ses favoris
 
 ## Gérer les comptes
 
@@ -353,8 +356,8 @@ Interface de l'application
 
 **Contraintes et limites**
 
-- les administrateurs peuvent se supprimer
-- utilise la déconnexion automatique de streamlit
+- les administrateurs peuvent se supprimer  
+- le non-accès aux endpoints utilise la déconnexion automatique de streamlit  
 
 # Bonnes pratiques
 
@@ -364,9 +367,9 @@ Interface de l'application
 
 - Gestion maîtrisée du dépôt GitHub  
 
-- Utilitaires Python : Ruff
+- Utilitaires Python : Ruff (formatter et linter)  
 
-- Tests unitaires : taux de couverture de 82 % du backend (hors DAO) 
+- Tests unitaires : taux de couverture de 82 % du backend (hors DAO)  
 
 - Score Pylint : 9.02/10
 
@@ -376,7 +379,7 @@ Interface de l'application
 
 **Code**
 
-- Améliorer et harmoniser le code en utilisant des design patterns  
+- Améliorer et harmoniser le code (appels à des endpoint splus spécifiques, design patterns)  
 
 - Implémenter des tests DAO  
 
@@ -385,17 +388,19 @@ Interface de l'application
 \vspace*{1cm}
 **Fonctionnalités**
 
+- Repérer et supprimer les irrégularités lors de la collecte de données  
+
 - Gérer la localisation de l'utilisateur pour lui faire des recommandations plus personnalisées  
 
-- Permettre une recherche de station par champ de recherche 
+- Améliorer la méthode statistique utilisée pour la prédiction  
 
 ## Conclusion
 
 **Ce que le projet nous a apporté**
 
-- Première expérience de développement d'une API  
+- Première expérience de développement d'une application  
 
-- Gestion d'API externe
+- Création et gestion d'API  
 
 ---
 
