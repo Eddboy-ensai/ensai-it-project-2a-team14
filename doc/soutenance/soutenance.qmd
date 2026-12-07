@@ -129,7 +129,7 @@ format:
 
 \begin{block}{Faiblesses internes}
 \begin{itemize}
-  \item des points de vue différents (usage de l'IA)
+  \item divergences sur l'usage de l'IA
   \item développement en parallèle de l'apprentissage
 \end{itemize}
 \end{block}
@@ -139,7 +139,7 @@ format:
 \begin{block}{Forces internes}
 \begin{itemize}
   \item une bonne organisation
-  \item de la bonne volonté
+  \item des membres impliqués
   \item des compétences complémentaires
   \item gestion des outils (GitHub, WhatsApp)
 \end{itemize}
@@ -188,8 +188,8 @@ format:
 }
 
 % Noeud C + trait
-\visible<3->{
-  \node[box] (c) at (-5,0) {
+\visible<5->{
+  \node[box] (c) at (5,0) {
   \textbf{Obtenir des recommandations}
   \rule{\linewidth}{0.4pt}
   - tenir compte de la disponibilité en temps réel \\
@@ -199,8 +199,8 @@ format:
 }
 
 % Noeud D + trait
-\visible<4->{
-  \node[box, text width=4.2cm,] (d) at (0,-2.5) {
+\visible<3->{
+  \node[box, text width=4.2cm,] (d) at (-5,0) {
   \textbf{Gérer les stations favorites}
   \rule{\linewidth}{0.4pt}
   - Ajouter/supprimer ses favoris \\
@@ -210,8 +210,8 @@ format:
 }
 
 % Noeud E + trait
-\visible<5->{
-  \node[box] (e) at (5,0) {
+\visible<4->{
+  \node[box] (e) at (0,-2.5) {
   \textbf{Gérer les comptes}
   \rule{\linewidth}{0.4pt}
   - privilèges utilisateurs/administrateurs \\
@@ -267,7 +267,7 @@ format:
       thick,
       text width=3.8cm,
       align=left,
-      inner sep=6pt] (a) at (0,-5) {
+      inner sep=6pt] (a) at (0,-4.5) {
   \textbf{Classes modèles}
   \rule{\linewidth}{0.4pt}
     User, Station, StationRecord, Favorite
@@ -277,11 +277,11 @@ format:
 }
 
 % Noeud D + ses flèches
-\visible<4->{
+\visible<3->{
   \node[box] (d) at (5.5,0) {
   \textbf{Bases de données}
   \rule{\linewidth}{0.4pt}
-  - Respect des formes normales
+  - Respect des formes normales \\
   - Quatre relations (Users, Stations, StationRecords, Favorites) \\
   - PostgreSQL
   };
@@ -308,7 +308,7 @@ format:
 
 **Contraintes et limites**  
 
-- des menus déroulants long
+- des menus déroulants long  
 - la carte n'est pas interactive
 
 
@@ -316,8 +316,9 @@ format:
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
+  \item sélection par cases à cocher dans le tableau des stations
   \item une table de liaison dans la base de données  
-  \item un tableau pour repertorié tous ses favoris  
+  \item favoris récupérés grâce au token de connexion
 \end{itemize}
 \end{block}
 
@@ -325,8 +326,8 @@ format:
 
 **Contraintes et limites**
 
-- l'affichage des favoris n'est actuellement disponible que dans "Mes informations"   
-- il n'ets pas possible d'accéder rapidement à la page de ses favoris
+- informations limitées sur les stations favorites  
+- pas d'accès direct par lien cliquable aux stations concernées
 
 ## Gérer les comptes
 
@@ -388,7 +389,7 @@ format:
 
 **Code**
 
-- Améliorer et harmoniser le code (appels à des endpoint splus spécifiques, design patterns)  
+- Améliorer et harmoniser le code (appels à des endpoints plus spécifiques, design patterns)  
 
 - Implémenter des tests DAO  
 

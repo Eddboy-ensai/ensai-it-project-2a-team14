@@ -3,7 +3,7 @@ import os
 import requests
 import streamlit as st
 
-DEFAULT_TIMEOUT = int(os.getenv("BACKEND_TIMEOUT", 5))
+DEFAULT_TIMEOUT = int(os.getenv("BACKEND_TIMEOUT", 20))
 API_URL = os.getenv("BACKEND_URL", "http://localhost:5000")
 
 
