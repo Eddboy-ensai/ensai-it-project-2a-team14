@@ -106,7 +106,7 @@ format:
 \begin{itemize}
   \item première expérience de développement d'API
   \item sujet ambitieux et complexe (backend + frontend)
-  \item du temps libre lorsque l'on n'avait pas les compétences, plus de temps lorsqu'on les avait
+  \item lutte contre l'emploi du temps (acquisition des compétences et charge de travail)
 \end{itemize}
 \end{block}
 
@@ -334,7 +334,7 @@ format:
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
   \item un super-administrateur / des administrateurs / des utilisateurs
-  \item 
+  \item La possibilité pour les utilisateurs de modifier leur propre profile
 \end{itemize}
 \end{block}
 
@@ -343,7 +343,7 @@ format:
 **Contraintes et limites**
 
 - les administrateurs peuvent se supprimer  
-- le non-accès aux endpoints utilise la déconnexion automatique de streamlit  
+- On ne peux changer le nom d'utilisateur sans connaitre le mot de passe
 
 ## Obtenir des recommandations
 
@@ -391,7 +391,11 @@ format:
 
 - Améliorer et harmoniser le code (appels à des endpoints plus spécifiques, design patterns)  
 
-- Implémenter des tests DAO  
+- Implémenter des tests DAO
+
+- code d'erreur frontend plus lisible pour un utilisateur
+
+- changement de fonction de hashage
 
 . . .
 
