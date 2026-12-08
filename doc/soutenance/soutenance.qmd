@@ -104,9 +104,8 @@ format:
 
 \begin{block}{Faiblesses environnementales}
 \begin{itemize}
-  \item première expérience de développement d'API
   \item sujet ambitieux et complexe (backend + frontend)
-  \item du temps libre lorsque l'on n'avait pas les compétences, plus de temps lorsqu'on les avait
+  \item lutte contre l'emploi du temps (acquisition des compétences et charge de travail)
 \end{itemize}
 \end{block}
 
@@ -130,6 +129,7 @@ format:
 \begin{block}{Faiblesses internes}
 \begin{itemize}
   \item divergences sur l'usage de l'IA
+  \item première expérience de développement d'API
   \item développement en parallèle de l'apprentissage
 \end{itemize}
 \end{block}
@@ -308,7 +308,7 @@ format:
 
 **Contraintes et limites**  
 
-- des menus déroulants long  
+- des menus déroulants longs 
 - la carte n'est pas interactive
 
 
@@ -317,7 +317,7 @@ format:
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
   \item sélection par cases à cocher dans le tableau des stations
-  \item une table de liaison dans la base de données  
+  \item une table de liaison dans la base de donnée  
   \item favoris récupérés grâce au token de connexion
 \end{itemize}
 \end{block}
@@ -334,7 +334,7 @@ format:
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
   \item un super-administrateur / des administrateurs / des utilisateurs
-  \item 
+  \item La possibilité pour les utilisateurs de modifier leur propre profil
 \end{itemize}
 \end{block}
 
@@ -343,7 +343,7 @@ format:
 **Contraintes et limites**
 
 - les administrateurs peuvent se supprimer  
-- le non-accès aux endpoints utilise la déconnexion automatique de streamlit  
+- On ne peut changer le nom d'utilisateur sans connaître le mot de passe
 
 ## Obtenir des recommandations
 
@@ -391,7 +391,11 @@ format:
 
 - Améliorer et harmoniser le code (appels à des endpoints plus spécifiques, design patterns)  
 
-- Implémenter des tests DAO  
+- Implémenter des tests DAO
+
+- messages d'erreur du frontend plus lisibles pour un utilisateur
+
+- sécurité : fonction de hachage plus robuste, durée de validité des tokens, token exigé pour modifier les favoris
 
 . . .
 
