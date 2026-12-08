@@ -87,9 +87,9 @@ format:
 ::: {.column width="40%"}
 \begin{block}{Contraintes}
 \begin{itemize}
-  \item existence de comptes "administrateurs"
   \item adaptable aux différentes villes (format GBFS)
   \item construire les indicateurs sur l'historique des enregistrements
+  \item existence de comptes "administrateurs"
 \end{itemize}
 \end{block}
 :::
@@ -149,7 +149,77 @@ format:
 
 ::::
 
-# Présentation de l'application
+# Présentation de l'application  
+
+## Schéma de l'architecture du code
+
+::: {.center}
+```{=latex}
+\begin{tikzpicture}[scale=0.90,
+  box/.style={
+    draw,
+    rounded corners,
+    thick,
+    text width=3cm,
+    minimum height=3.2cm,
+    align=left,
+    inner sep=6pt
+  }
+]
+
+% Noeud A : toujours visible
+\node[box] (b) at (-6.2,0) {
+\textbf{Frontend}
+\rule{\linewidth}{0.4pt}
+- Interface de l'application \\
+- streamlit
+};
+
+
+% Noeud B + sa flèche
+\visible<2->{
+  \node[box] (c) at (0,0) {
+  \textbf{Backend}
+  \rule{\linewidth}{0.4pt}
+  - Séparations en couches \\
+  controller/service/DAO \\
+  - fastapi et psycopg2
+  };
+  \draw[<->, thick] (b) -- (c) node[midway, sloped, above]{requêtes} node[midway, sloped, below]{réponses};
+%}
+
+% Noeud C + sa flèche
+%\visible<3->{
+  \node[draw,
+      rounded corners,
+      thick,
+      text width=3.8cm,
+      align=left,
+      inner sep=6pt] (a) at (0,-4.5) {
+  \textbf{Classes modèles}
+  \rule{\linewidth}{0.4pt}
+    User, Station, StationRecord, Favorite
+  };
+  \draw[->, thick] (c) -- (a) node[midway, sloped, above]{utilise};
+
+}
+
+% Noeud D + ses flèches
+\visible<3->{
+  \node[box] (d) at (5.5,0) {
+  \textbf{Bases de données}
+  \rule{\linewidth}{0.4pt}
+  - Respect des formes normales \\
+  - Quatre relations (Users, Stations, StationRecords, Favorites) \\
+  - PostgreSQL
+  };
+  \draw[->, thick] (c) -- (d) node[midway, above]{appelle};
+}
+
+\end{tikzpicture}
+```
+
+:::
 
 ## Les différentes fonctionnalités
 
@@ -222,76 +292,6 @@ format:
 
 \end{tikzpicture}
 ```
-
-## Schéma de l'architecture du code
-
-::: {.center}
-```{=latex}
-\begin{tikzpicture}[scale=0.90,
-  box/.style={
-    draw,
-    rounded corners,
-    thick,
-    text width=3cm,
-    minimum height=3.2cm,
-    align=left,
-    inner sep=6pt
-  }
-]
-
-% Noeud A : toujours visible
-\node[box] (b) at (-6.2,0) {
-\textbf{Frontend}
-\rule{\linewidth}{0.4pt}
-- Interface de l'application \\
-- streamlit
-};
-
-
-% Noeud B + sa flèche
-\visible<2->{
-  \node[box] (c) at (0,0) {
-  \textbf{Backend}
-  \rule{\linewidth}{0.4pt}
-  - Séparations en couches \\
-  controller/service/DAO \\
-  - fastapi et psycopg2
-  };
-  \draw[<->, thick] (b) -- (c) node[midway, sloped, above]{requêtes} node[midway, sloped, below]{réponses};
-%}
-
-% Noeud C + sa flèche
-%\visible<3->{
-  \node[draw,
-      rounded corners,
-      thick,
-      text width=3.8cm,
-      align=left,
-      inner sep=6pt] (a) at (0,-4.5) {
-  \textbf{Classes modèles}
-  \rule{\linewidth}{0.4pt}
-    User, Station, StationRecord, Favorite
-  };
-  \draw[->, thick] (c) -- (a) node[midway, sloped, above]{utilise};
-
-}
-
-% Noeud D + ses flèches
-\visible<3->{
-  \node[box] (d) at (5.5,0) {
-  \textbf{Bases de données}
-  \rule{\linewidth}{0.4pt}
-  - Respect des formes normales \\
-  - Quatre relations (Users, Stations, StationRecords, Favorites) \\
-  - PostgreSQL
-  };
-  \draw[->, thick] (c) -- (d) node[midway, above]{appelle};
-}
-
-\end{tikzpicture}
-```
-
-:::
 
 # Fonctionnalités {background-color="#2C4A6E"}
 
