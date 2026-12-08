@@ -399,7 +399,7 @@ format:
 
 . . .
 
-\vspace*{1cm}
+\vspace*{0.5cm}
 **Fonctionnalités**
 
 - Repérer et supprimer les irrégularités lors de la collecte de données  
