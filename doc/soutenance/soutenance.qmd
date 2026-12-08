@@ -87,9 +87,9 @@ format:
 ::: {.column width="40%"}
 \begin{block}{Contraintes}
 \begin{itemize}
-  \item adaptable aux différentes villes (format GBFS)
-  \item construire les indicateurs sur l'historique des enregistrements
-  \item existence de comptes "administrateurs"
+  \item Adaptable aux différentes villes (format GBFS)
+  \item Construire les indicateurs sur l'historique des enregistrements
+  \item Existence de comptes "administrateurs"
 \end{itemize}
 \end{block}
 :::
@@ -104,8 +104,8 @@ format:
 
 \begin{block}{Faiblesses environnementales}
 \begin{itemize}
-  \item sujet ambitieux et complexe (backend + frontend)
-  \item lutte contre l'emploi du temps (acquisition des compétences et charge de travail)
+  \item Sujet ambitieux et complexe \\ backend + frontend
+  \item Lutte contre l'emploi du temps (acquisition des compétences et charge de travail)
 \end{itemize}
 \end{block}
 
@@ -114,9 +114,9 @@ format:
 \vspace{0.45cm}
 \begin{block}{Forces environnementales}
 \begin{itemize}
-  \item tuteur à l'écoute
-  \item template et solutions techniques fournis
-  \item jours d'immersion
+  \item Tuteur à l'écoute
+  \item Template et solutions techniques fournis
+  \item Jours d'immersion
 \end{itemize}
 \end{block}
 
@@ -128,9 +128,9 @@ format:
 
 \begin{block}{Faiblesses internes}
 \begin{itemize}
-  \item divergences sur l'usage de l'IA
-  \item première expérience de développement d'API
-  \item développement en parallèle de l'apprentissage
+  \item Divergences sur l'usage de l'IA
+  \item Première expérience de développement d'API
+  \item Développement en parallèle de l'apprentissage
 \end{itemize}
 \end{block}
 
@@ -138,10 +138,10 @@ format:
 
 \begin{block}{Forces internes}
 \begin{itemize}
-  \item une bonne organisation
-  \item des membres impliqués
-  \item des compétences complémentaires
-  \item gestion des outils (GitHub, WhatsApp)
+  \item Une bonne organisation
+  \item Des membres impliqués
+  \item Des compétences complémentaires
+  \item Gestion des outils (GitHub, WhatsApp)
 \end{itemize}
 \end{block}
 
@@ -171,19 +171,20 @@ format:
 \node[box] (b) at (-6.2,0) {
 \textbf{Frontend}
 \rule{\linewidth}{0.4pt}
-- Interface de l'application \\
-- streamlit
+- Interface de \\ l'application \\
+- Streamlit
 };
 
 
 % Noeud B + sa flèche
 \visible<2->{
-  \node[box] (c) at (0,0) {
+  \node[box, text width=3.5cm] (c) at (0,0) {
   \textbf{Backend}
   \rule{\linewidth}{0.4pt}
-  - Séparations en couches \\
-  controller/service/DAO \\
-  - fastapi et psycopg2
+  Séparations en couches \\
+  - controller(FastAPI) \\
+  - service \\
+  - DAO (psycopg2)
   };
   \draw[<->, thick] (b) -- (c) node[midway, sloped, above]{requêtes} node[midway, sloped, below]{réponses};
 %}
@@ -193,7 +194,7 @@ format:
   \node[draw,
       rounded corners,
       thick,
-      text width=3.8cm,
+      text width=6cm,
       align=left,
       inner sep=6pt] (a) at (0,-4.5) {
   \textbf{Classes modèles}
@@ -210,7 +211,7 @@ format:
   \textbf{Bases de données}
   \rule{\linewidth}{0.4pt}
   - Respect des formes normales \\
-  - Quatre relations (Users, Stations, StationRecords, Favorites) \\
+  - Quatre tables \\
   - PostgreSQL
   };
   \draw[->, thick] (c) -- (d) node[midway, above]{appelle};
@@ -230,7 +231,7 @@ format:
     rounded corners,
     thick,
     text width=3.8cm,
-    align=left,
+    align=flush left,
     inner sep=6pt
   }
 ]
@@ -262,8 +263,8 @@ format:
   \node[box] (c) at (5,0) {
   \textbf{Obtenir des recommandations}
   \rule{\linewidth}{0.4pt}
-  - tenir compte de la disponibilité en temps réel \\
-  - scores de recommandation adaptés
+  - Tenir compte de la disponibilité en temps réel \\
+  - Scores de recommandation adaptés
   };
   \draw[-, thick] (a) -- (c);
 }
@@ -284,8 +285,8 @@ format:
   \node[box] (e) at (0,-2.5) {
   \textbf{Gérer les comptes}
   \rule{\linewidth}{0.4pt}
-  - privilèges utilisateurs/administrateurs \\
-  - modifier les informations de son compte
+  - Privilèges utilisateurs/ administrateurs \\
+  - Modifier les informations de son compte
   };
   \draw[-, thick] (a) -- (e);
 }
@@ -299,8 +300,8 @@ format:
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
-  \item une seule page pour l'affichage des informations (généralistes et spécifiques à une station)
-  \item accès à la page d'une station par rafraichissement de la page et paramètre de requête
+  \item Une seule page pour l'affichage des informations (généralistes et spécifiques à une station)
+  \item Accès à la page d'une station par rafraichissement de la page et paramètre de requête
 \end{itemize}
 \end{block}
 
@@ -308,17 +309,17 @@ format:
 
 **Contraintes et limites**  
 
-- des menus déroulants longs 
-- la carte n'est pas interactive
+- Des menus déroulants longs 
+- La carte n'est pas interactive
 
 
 ## Gérer les stations favorites
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
-  \item sélection par cases à cocher dans le tableau des stations
-  \item une table de liaison dans la base de donnée  
-  \item favoris récupérés grâce au token de connexion
+  \item Sélection par cases à cocher dans le tableau des stations
+  \item Une table de liaison dans la base de données  
+  \item Favoris récupérés grâce au token de connexion
 \end{itemize}
 \end{block}
 
@@ -326,14 +327,14 @@ format:
 
 **Contraintes et limites**
 
-- informations limitées sur les stations favorites  
-- pas d'accès direct par lien cliquable aux stations concernées
+- Informations limitées sur les stations favorites  
+- Pas d'accès direct par lien cliquable aux stations concernées
 
 ## Gérer les comptes
 
 \begin{block}{Choix d'implémentation}
 \begin{itemize}
-  \item un super-administrateur / des administrateurs / des utilisateurs
+  \item Un super-administrateur / des administrateurs / des utilisateurs
   \item La possibilité pour les utilisateurs de modifier leur propre profil
 \end{itemize}
 \end{block}
@@ -342,7 +343,7 @@ format:
 
 **Contraintes et limites**
 
-- les administrateurs peuvent se supprimer  
+- Les administrateurs peuvent se supprimer  
 - On ne peut changer le nom d'utilisateur sans connaître le mot de passe
 
 ## Obtenir des recommandations
@@ -377,9 +378,9 @@ format:
 
 - Gestion maîtrisée du dépôt GitHub  
 
-- Utilitaires Python : Ruff (formatter et linter)  
+- Utilitaires Python : Ruff (formatter et linter), uv pour gérer les dépendances  
 
-- Tests unitaires : taux de couverture de 82 % du backend (hors DAO)  
+- Tests unitaires (pytest et mock): taux de couverture de 82 % du backend (hors DAO)  
 
 - Score Pylint : 9.02/10
 
@@ -393,9 +394,9 @@ format:
 
 - Implémenter des tests DAO
 
-- messages d'erreur du frontend plus lisibles pour un utilisateur
+- Messages d'erreur du frontend plus lisibles pour un utilisateur
 
-- sécurité : fonction de hachage plus robuste, durée de validité des tokens, token exigé pour modifier les favoris
+- Sécurité : fonction de hachage plus robuste, durée de validité des tokens, token exigé pour modifier les favoris
 
 . . .
 
@@ -414,10 +415,25 @@ format:
 
 - Première expérience de développement d'une application  
 
-- Création et gestion d'API  
+- Gestion d'une architecture multicouche  
+
+- Application fonctionnelle et cahier des charges respecté  
 
 ---
 
 \begin{center}
 {\Large \textbf{\textcolor{primary}{Merci pour votre attention}}}
 \end{center}
+
+# Annexe  
+
+- Sous-score de saturation :  
+$Spick = (1 - Pshort) ^ {0.5} \times dshort ^ {0.5}$  
+où $dshort = \exp(-\frac{Dshort}{3600})$
+
+- Score de fiabilité :  
+$S = 100 \times (0.5 \times Spick + 0.5 \times Sdrop)$  
+
+- Score de recommandation :  
+$Score = 100 \times (d ^ {0.3} \times n ^ {0.5} \times Spick ^ {0.2})$  
+où $d = \exp(- \frac{D}{800})$, $n = 1 - \exp(- \frac{N}{3})$
